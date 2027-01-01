@@ -162,8 +162,10 @@ git clone https://github.com/moksh-09/Revia_.git
 cd Revia_
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements.txt fastapi uvicorn
 ```
+
+`requirements.txt` covers the agent and evaluation dependencies, while `fastapi` and `uvicorn` are required for `token_server.py`.
 
 ### 2. Start the token server
 
